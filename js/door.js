@@ -150,7 +150,7 @@ class Door {
                 infoContent.innerHTML = `
                     <h3>Connectgame</h3>
                     <p>Connect 3 or more items from the Nextflow universe to win in this fun game!</p>
-                    <a href="https://maxulysse.github.io/games/connectgame/" target="_blank" class="info-link">Play now!→</a>
+                    <a href="https://nf-core.github.io/connectgame/connectgame/" target="_blank" class="info-link">Play now!→</a>
                 `;
                 break;
             case 9:
